@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja" data-kind="staff" data-view="load">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; frame-src https://script.google.com https://*.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<title>みやび 職員</title>
+<meta name="description" content="みやび国語塾の先生・職員用のページです。">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<!-- iPhone のホーム画面に入れたときの名前と、全画面で開くしるし -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="みやび 職員">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/staff-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/staff-32.png">
+<link rel="stylesheet" href="../app.css">
+</head>
+<body>
+<div id="box"></div>
+<div id="load">
+  <img class="logo" src="../icons/logo-staff.png" alt="みやび国語塾" width="210" height="32">
+  <span class="spin" aria-hidden="true"></span>
+  <p id="msg" role="status">読み込んでいます…</p>
+  <div id="help" hidden>
+    <button type="button" class="btn" id="again">もう一度読み込む</button>
+  </div>
+</div>
+<main id="guide"></main>
+<noscript><p>このページは、ブラウザの JavaScript をオンにしてお使いください。</p></noscript>
+<script src="../app.js"></script>
+</body>
+</html>
